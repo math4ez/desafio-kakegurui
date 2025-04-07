@@ -1,0 +1,49 @@
+<body>
+    <!-- Cartas caindo (geradas pelo JS) -->
+    <section id="cards-container" aria-live="polite"></section>
+    <div id="card-interaction-area"></div>
+
+    <!-- Conteúdo principal -->
+    <img src="https://i.postimg.cc/GpCxYmvc/title.png" alt="Logo do Jogo Pedra, Papel e Tesoura" class="logo">
+
+    <main class="container">
+        <div class="content">
+            <h2>DESAFIO KAKEGURUI</h2>
+            <p>ESCOLHA SUA JOGADA:</p>
+            
+            <div class="choices">
+                <button type="button" class="choice-btn" onclick="jogar('pedra')">✊ PEDRA</button>
+                <button type="button" class="choice-btn" onclick="jogar('papel')">✋ PAPEL</button>
+                <button type="button" class="choice-btn" onclick="jogar('tesoura')">✌️ TESOURA</button>
+            </div>
+            
+            <section class="result" id="resultado" aria-live="assertive">
+                <div class="result-content">
+                    Pronto para jogar!
+                </div>
+            </section>
+            
+            <div class="scores">
+                <div class="score-box">
+                    <span class="score-label">User</span>
+                    <span class="score-value" id="player-score">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="score-label">CPU</span>
+                    <span class="score-value" id="computer-score">0</span>
+                </div>
+            </div>
+
+            <button type="button" id="reset-btn" class="choice-btn">🔄 Reiniciar</button>
+        </div>
+    </main>
+    
+    <footer role="contentinfo">
+        <a href="https://www.alura.com.br/" target="_blank" rel="noopener noreferrer">
+            Alura - Imersão DEV - Análise e Desenvolvimento de Sistemas
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
