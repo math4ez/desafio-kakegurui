@@ -10,6 +10,7 @@ Jogo de **Pedra, Papel e Tesoura contra a CPU** com visual inspirado em Kakeguru
 ## Demo
 
 - **Jogo:** <https://math4ez.github.io/desafio-kakegurui/src/>
+- **Versão original no CodePen:** <https://codepen.io/Matheus-Brasil-the-sasster/full/wBvRrYO>
 - O endereço raiz (<https://math4ez.github.io/desafio-kakegurui/>) **não** abre o jogo: não há `index.html` na raiz do repositório, então o GitHub Pages serve apenas a página padrão do tema Jekyll. O jogo fica em `src/`.
 
 ## Prints
@@ -57,7 +58,7 @@ desafio-kakegurui/
 
 ## Limitações e observações
 
-- O arquivo `src/index.html` **não tem `<head>` e não referencia o `style.css`** — por isso, ao abrir o jogo hoje, ele aparece sem a estilização (veja o print `jogo.png`: botões e textos com a aparência padrão do navegador). A lógica do jogo funciona normalmente. Para ver o visual completo, é preciso ligar o CSS ao HTML.
+- O arquivo `src/index.html` agora é um documento HTML completo, com `<head>` e `<link rel="stylesheet" href="style.css">`, igual à versão original do CodePen — o jogo abre com a estilização completa (antes ele aparecia sem estilo porque o CSS existia no repo mas nunca era carregado).
 - A imagem do logotipo (`title.png`, hospedada no postimg.cc) **retorna 404** e não aparece — no lugar fica o ícone de imagem quebrada.
 - O jogo não tem testes automatizados nem sistema de build.
 - Os textos da interface estão em português; o tema é inspirado no anime Kakegurui.
