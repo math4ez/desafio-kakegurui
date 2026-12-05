@@ -46,7 +46,6 @@ function checkAge() {
   `;
 
   ageModal.innerHTML = `
-    <img src="https://i.postimg.cc/GpCxYmvc/title.png" alt="Logo" style="max-width: 200px; margin-bottom: 30px;">
     <h2 style="color: var(--accent); margin-bottom: 20px; font-size: 2rem;">VERIFICAÇÃO DE IDADE</h2>
     <p style="margin-bottom: 30px; text-align: center; max-width: 80%; line-height: 1.6;">
       Este jogo contém temas de cassino e é destinado exclusivamente a maiores de 18 anos.
