@@ -5,7 +5,7 @@ Jogo de **Pedra, Papel e Tesoura contra a CPU** com visual inspirado em Kakeguru
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
+© 2026 Matheus Brasil. Todos os direitos reservados.
 
 ## Demo
 
@@ -62,3 +62,7 @@ desafio-kakegurui/
 - A imagem do logotipo (`title.png`, hospedada no postimg.cc) **retorna 404** e não aparece — no lugar fica o ícone de imagem quebrada.
 - O jogo não tem testes automatizados nem sistema de build.
 - Os textos da interface estão em português; o tema é inspirado no anime Kakegurui.
+
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
